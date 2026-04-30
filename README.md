@@ -24,7 +24,6 @@ const julian = {
 };
 ```
 
-I build production web apps and run a homelab because I like understanding how things work from the browser all the way down to the metal.
 
 ---
 

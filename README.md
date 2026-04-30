@@ -20,7 +20,7 @@ const julian = {
     stack: ["TypeScript", "Next.js", "PostgreSQL", "Prisma", "Supabase"],
     currentBuild: "JobTrackr — SaaS job application tracker",
     homelab: "Proxmox VE → Ubuntu VM → Docker containers → self-hosted everything",
-    coffee: true,
+    juice: true,
 };
 ```
 

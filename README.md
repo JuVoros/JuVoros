@@ -57,17 +57,7 @@ const julian = {
 
 <table>
 <tr>
-<td width="50%">
 
-**[JobTrackr](https://jobtrackr-olive.vercel.app/login)** — *Full-Stack SaaS*
-<br>
-Production job tracker with auth, row-level security, PostgreSQL + Prisma, deployed on Vercel.
-<br><br>
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase`
-<br>
-[🌐 Live](https://jobtrackr-olive.vercel.app/login) · [💻 Code](https://github.com/JuVoros/-JOBTRACKR)
-
-</td>
 <td width="50%">
 
 **[Studio IvI](https://thestudioivi.com)** — *Client Site*

@@ -100,38 +100,10 @@ Autonomous AI with A* pathfinding, decision trees, and multithreading under hard
 
 ### 🖥️ Homelab
 
-```
-Dell OptiPlex 7060 Micro
-  └── Proxmox VE
-       ├── Ubuntu VM → Docker containers (self-hosted services)
-       └── Networking: TP-Link AX21 + 8-port switch + VLAN segmentation
-  
-TerraMaster F4-210 NAS
-  └── 3-2-1 backup strategy → Backblaze B2 offsite replication
-```
+
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JuVoros&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117&title_color=BD93F9&icon_color=BD93F9&text_color=F8F8F2&ring_color=BD93F9" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=JuVoros&theme=dracula&hide_border=true&background=0D1117&ring=BD93F9&fire=FF6E96&currStreakLabel=BD93F9" />
-
-</div>
-
-<div align="center">
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuVoros&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117&title_color=BD93F9&text_color=F8F8F2" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JuVoros&theme=dracula&hide_border=true&bg_color=0d1117&color=BD93F9&line=BD93F9&point=FF6E96&area=true&area_color=BD93F9)](https://github.com/JuVoros)
-
-</div>
 
 ---
 
